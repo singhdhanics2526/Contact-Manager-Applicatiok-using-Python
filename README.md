@@ -2,12 +2,12 @@
 This is a contact Manager application which uses Tkinter and sqlite3
 
 Features:
-User Authentication — Register and log in with securely hashed passwords (SHA-256 with salt)
-Per-User Contacts — Each user's contacts are stored and isolated in their own account
-Full CRUD — Add, view, update, and delete contacts
-Search — Search contacts by name, phone, or email
-Categories — Organize contacts as Personal, Business, Family, Friends, or Other
-Clean GUI — Built with Tkinter, featuring a login screen and a main contact manager view.
+User Authentication: Register and log in with securely hashed passwords (SHA-256 with salt)
+Per-User Contacts: Each user's contacts are stored and isolated in their own account
+Full CRUD: Add, view, update, and delete contacts
+Search: Search contacts by name, phone, or email
+Categories: Organize contacts as Personal, Business, Family, Friends, or Other
+Clean GUI:  Built with Tkinter, featuring a login screen and a main contact manager view.
 
 Project Structure:
 main.py- App entry point; manages screen transitionsgui.pyMain contact manager UI (CRUD, search, list)
@@ -30,6 +30,6 @@ Use the Search bar to filter contacts by name, phone, or email
 Click Logout to return to the login screen
 
 Security Notes:
-Passwords are never stored in plain text — each is salted and hashed with SHA-256
+Passwords are never stored in plain text: each is salted and hashed with SHA-256
 All database queries use parameterized statements to prevent SQL injection
-Contacts are scoped to the authenticated user via user_id foreign key enforcement
+Contacts are scoped to the authenticated user via user_id foreign key enforcement.
